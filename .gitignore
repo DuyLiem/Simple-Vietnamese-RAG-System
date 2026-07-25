@@ -1,17 +1,36 @@
-.env
-.env.*
-!.env.example
-
+# Python
 __pycache__/
 *.py[cod]
-.ipynb_checkpoints/
+*.pyo
+*.pyd
 
+# Virtual environment
 .venv/
 venv/
+env/
 
-database/chroma_db/
+# Environment variables
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Cache
+.cache/
+.pytest_cache/
+
+# Model cache
 models/*
 !models/README.md
 
-*.log
+# Vector database
+database/chroma_db/*
+!database/chroma_db/.gitkeep
+
+# Operating system
 .DS_Store
+Thumbs.db
+
+# Logs
+*.log
