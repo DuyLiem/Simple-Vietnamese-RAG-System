@@ -1,0 +1,12 @@
+{
+  "source_file": "QCDT_2025_5445_QD-DHBK.pdf",
+  "source_path": "data_source\\ĐHBKHN\\QCDT_2025_5445_QD-DHBK.pdf",
+  "file_extension": ".pdf",
+  "language": "vi",
+  "source_type": "pdf",
+  "page_start": 1,
+  "page_end": 34,
+  "content_type": "document",
+  "extraction_method": "pdf_text",
+  "normalized_format": "markdown"
+}

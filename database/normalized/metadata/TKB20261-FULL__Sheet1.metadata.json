@@ -1,0 +1,10 @@
+{
+  "source_file": "TKB20261-FULL.xlsx",
+  "source_path": "data_source\\ĐHBKHN\\TKB20261-FULL.xlsx",
+  "source_type": "excel",
+  "sheet_name": "Sheet1",
+  "row_count": 9504,
+  "content_type": "table_row",
+  "extraction_method": "excel_parse",
+  "normalized_format": "jsonl"
+}
