@@ -40,7 +40,7 @@ class Settings:
     top_k: int = 4
 
     temperature: float = 0.2
-    max_new_tokens: int = 450
+    max_new_tokens: int = 200
 
     huggingface_token: str | None = get_optional_env("HF_TOKEN")
 
